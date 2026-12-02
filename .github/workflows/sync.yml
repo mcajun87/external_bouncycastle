@@ -1,4 +1,4 @@
-name: OTA
+name: external_bouncycastle
 
 permissions:
   contents: write
@@ -31,7 +31,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git remote add upstream https://github.com/mcajun87/Evolution-X_external_bouncycastle.git
+          git remote add upstream https://github.com/Evolution-X/external_bouncycastle.git
           git fetch upstream cnb
           git fetch origin
 
